@@ -6,7 +6,7 @@ Whether you're using native DLSS games or compatible non-DLSS titles through DLS
 
 ## Download
 
-Get the latest version of DLSS 5 Swapper from the official GitHub Releases page.
+* **Download:** [dlss5swapper.org/download](https://dlss5swapper.org/download)
 
 **Latest Version: 2.2.9**
 
@@ -33,7 +33,7 @@ DLSS 5 Swapper combines game management, DLSS installation, and rendering config
 ## ☕ Support Dlss 5 Swapper
 
 * **Official Website:** [dlss5swapper.org](https://dlss5swapper.org/)
-* **Download:** [dlss5swapper.org/download](https://dlss5swapper.org/download)
+
 
 
 ---
