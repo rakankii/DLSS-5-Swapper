@@ -59,8 +59,6 @@ DirectX 8/9 used dgVoodoo2 **2.87.4**, a build that antivirus engines flag. The 
 
 Inside dgVoodoo the title becomes DirectX 11, and some setups load only `d3d11.dll`, never `dxgi.dll`, so ReShade never started. A ReShade file choice is offered for these games now; `dxgi.dll` stays the default.
 
-[**Read the Full 2.2.9 Release Notes →**](https://github.com/rakanki911/DLSS5-Swapper/releases/tag/v2.2.9)
-
 ## What's New in Version 2.2.8
 
 Version 2.2.8 adds a ReShade file choice for DirectX 11, a second application theme, current DLSS and add-on builds, and a second OptiScaler option per game.
@@ -107,8 +105,6 @@ The driver warning is gone. **616.64+** faulted with the old v4.7 consumer, not 
 - A game card closes from the dimmed area.
 - The F8 panel drives both RenoDX builds.
 - DX11 and DX12 executables with the same name both appear in the picker.
-
-[**Read the Full 2.2.8 Release Notes →**](https://github.com/rakanki911/DLSS5-Swapper/releases/tag/v2.2.8)
 
 ## Overlay Preview
 
