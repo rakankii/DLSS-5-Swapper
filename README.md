@@ -4,13 +4,6 @@
 
 Whether you're using native DLSS games or compatible non-DLSS titles through DLSS5-Feeder, DLSS 5 Swapper makes managing your DLSS 5 setup easier.
 
-[![Latest Release](https://img.shields.io/github/v/release/rakanki911/DLSS5-Swapper?color=8fd400&label=Latest%20Release)](https://github.com/rakanki911/DLSS5-Swapper/releases/latest)
-[![Total Downloads](https://img.shields.io/github/downloads/rakanki911/DLSS5-Swapper/total?color=8fd400&label=Downloads)](https://github.com/rakanki911/DLSS5-Swapper/releases)
-![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-8fd400)
-![Languages](https://img.shields.io/badge/Languages-38-8fd400)
-
----
-
 ## Download
 
 Get the latest version of DLSS 5 Swapper from the official GitHub Releases page.
@@ -20,8 +13,7 @@ Get the latest version of DLSS 5 Swapper from the official GitHub Releases page.
 ## Screenshots
 
 ### Home
-
-![DLSS 5 Swapper Home](https://raw.githubusercontent.com/rakanki911/DLSS5-Swapper/main/docs/screenshots/01-home.png)
+![DLSS 5 Swapper Home](/src/01-home.png) "DLSS 5 Swapper Home")
 
 ## Features
 
