@@ -17,14 +17,6 @@ Get the latest version of DLSS 5 Swapper from the official GitHub Releases page.
 
 **Latest Version: 2.2.9**
 
-| Download | Description |
-|---|---|
-| [Windows Installer](https://github.com/rakanki911/DLSS5-Swapper/releases/download/v2.2.1/DLSS5-Swapper-Setup-2.2.1.exe) | Standard Windows installation |
-| [Portable Version](https://github.com/rakanki911/DLSS5-Swapper/releases/download/v2.2.1/DLSS5-Swapper-2.2.1-portable.exe) | Run without installing |
-| [SHA256 Checksums](https://github.com/rakanki911/DLSS5-Swapper/releases/download/v2.2.1/SHA256SUMS.txt) | Verify downloaded files |
-
-[**View All Releases →**](https://github.com/rakanki911/DLSS5-Swapper/releases)
-
 ## Screenshots
 
 ### Home
